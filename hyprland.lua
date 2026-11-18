@@ -45,3 +45,9 @@ require("hyprland.shellOverrides.main")
 
 -- Bind the dedicated calculator key to open KCalc
 hl.bind("XF86Calculator", hl.dsp.exec_cmd("kcalc"), { description = "Launch KCalc" })
+
+hl.config({
+	misc = {
+		bell_sound = "none",
+	},
+})
