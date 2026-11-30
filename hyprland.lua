@@ -51,3 +51,11 @@ hl.config({
 		bell_sound = "none",
 	},
 })
+
+-- Enter passthrough mode (all Hyprland binds disabled)
+hl.bind("SUPER + F12", hl.dsp.submap("passthru"))
+
+-- Inside this submap, only one bind exists: the way out
+hl.define_submap("passthru", function()
+	hl.bind("SUPER + F12", hl.dsp.submap("reset"))
+end)
